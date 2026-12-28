@@ -1,0 +1,6 @@
+{
+  "name": "Svep",
+  "description": "Svep dig till ditt nästa studentjobb i Stockholm och hela Sverige. Bygg ett ATS-anpassat CV, svep bland riktiga jobb från Platsbanken, få automatiska personliga brev och konkreta tips för Willys, ICA och andra arbetsgivare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
